@@ -1,0 +1,31 @@
+<mxfile host="65bd71144e">
+    <diagram id="7OGli4Q_MUUo0HX4JKQ_" name="ページ-1">
+        <mxGraphModel dx="741" dy="463" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="lQOP9N4sG1Fz6rxzKtGA-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="order_items" vertex="1">
+                    <mxGeometry height="60" width="120" x="290" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="lQOP9N4sG1Fz6rxzKtGA-5" edge="1" parent="1" source="lQOP9N4sG1Fz6rxzKtGA-2" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=0;endArrow=ERoneToMany;endFill=0;" target="lQOP9N4sG1Fz6rxzKtGA-1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lQOP9N4sG1Fz6rxzKtGA-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="orders" vertex="1">
+                    <mxGeometry height="60" width="120" x="430" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="lQOP9N4sG1Fz6rxzKtGA-4" edge="1" parent="1" source="lQOP9N4sG1Fz6rxzKtGA-3" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;startArrow=ERmandOne;startFill=0;endArrow=ERzeroToMany;endFill=0;" target="lQOP9N4sG1Fz6rxzKtGA-1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="lQOP9N4sG1Fz6rxzKtGA-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="products" vertex="1">
+                    <mxGeometry height="60" width="120" x="140" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="lQOP9N4sG1Fz6rxzKtGA-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="商品は注文詳細に含まれる" vertex="1">
+                    <mxGeometry height="30" width="150" x="125" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="lQOP9N4sG1Fz6rxzKtGA-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="注文は注文詳細を持つ" vertex="1">
+                    <mxGeometry height="30" width="130" x="425" y="170" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
