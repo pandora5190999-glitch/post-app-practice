@@ -1,0 +1,52 @@
+<mxfile host="65bd71144e">
+    <diagram id="HhAiMQhr9brVJMy-OopQ" name="ページ-1">
+        <mxGraphModel dx="866" dy="798" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-7" edge="1" parent="1" source="dfoNfKYXUVPEJq90QMy9-1" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dfoNfKYXUVPEJq90QMy9-6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ルーティング" vertex="1">
+                    <mxGeometry height="60" width="220" x="304" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-11" edge="1" parent="1" source="dfoNfKYXUVPEJq90QMy9-2" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="dfoNfKYXUVPEJq90QMy9-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-14" edge="1" parent="1" source="dfoNfKYXUVPEJq90QMy9-2" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="dfoNfKYXUVPEJq90QMy9-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="ビュー" vertex="1">
+                    <mxGeometry height="60" width="220" x="84" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-13" edge="1" parent="1" source="dfoNfKYXUVPEJq90QMy9-3" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="dfoNfKYXUVPEJq90QMy9-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="認可" vertex="1">
+                    <mxGeometry height="60" width="220" x="530" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-9" edge="1" parent="1" source="dfoNfKYXUVPEJq90QMy9-4" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dfoNfKYXUVPEJq90QMy9-5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="モデル" vertex="1">
+                    <mxGeometry height="60" width="220" x="310" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="データベース" vertex="1">
+                    <mxGeometry height="60" width="220" x="310" y="650" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-8" edge="1" parent="1" source="dfoNfKYXUVPEJq90QMy9-6" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dfoNfKYXUVPEJq90QMy9-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-10" edge="1" parent="1" source="dfoNfKYXUVPEJq90QMy9-6" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dfoNfKYXUVPEJq90QMy9-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-12" edge="1" parent="1" source="dfoNfKYXUVPEJq90QMy9-6" style="edgeStyle=orthogonalEdgeStyle;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="dfoNfKYXUVPEJq90QMy9-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="dfoNfKYXUVPEJq90QMy9-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="コントローラー" vertex="1">
+                    <mxGeometry height="60" width="220" x="304" y="165" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
