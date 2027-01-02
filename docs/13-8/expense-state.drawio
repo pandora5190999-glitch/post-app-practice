@@ -1,0 +1,46 @@
+<mxfile host="65bd71144e">
+    <diagram id="ZC9MNycaNZP0aZSba6Jk" name="ページ-1">
+        <mxGraphModel dx="502" dy="463" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="chR-GYtbIn8in8LT53j0-5" edge="1" parent="1" source="chR-GYtbIn8in8LT53j0-1" style="edgeStyle=none;shape=connector;rounded=1;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" target="chR-GYtbIn8in8LT53j0-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="chR-GYtbIn8in8LT53j0-1" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=#000000;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="394" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="chR-GYtbIn8in8LT53j0-6" edge="1" parent="1" source="chR-GYtbIn8in8LT53j0-2" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" target="chR-GYtbIn8in8LT53j0-4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="chR-GYtbIn8in8LT53j0-7" edge="1" parent="1" source="chR-GYtbIn8in8LT53j0-2" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" target="chR-GYtbIn8in8LT53j0-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="chR-GYtbIn8in8LT53j0-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="承認待ち" vertex="1">
+                    <mxGeometry height="60" width="120" x="354" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="chR-GYtbIn8in8LT53j0-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="承認済み" vertex="1">
+                    <mxGeometry height="60" width="120" x="240" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="chR-GYtbIn8in8LT53j0-8" edge="1" parent="1" source="chR-GYtbIn8in8LT53j0-4" style="edgeStyle=orthogonalEdgeStyle;shape=connector;rounded=1;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;strokeColor=default;align=center;verticalAlign=middle;fontFamily=Helvetica;fontSize=11;fontColor=default;labelBackgroundColor=default;endArrow=classic;" target="chR-GYtbIn8in8LT53j0-2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="chR-GYtbIn8in8LT53j0-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="差し戻し" vertex="1">
+                    <mxGeometry height="60" width="120" x="474" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="chR-GYtbIn8in8LT53j0-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="新規申請" vertex="1">
+                    <mxGeometry height="30" width="60" x="414" y="190" as="geometry"/>
+                </mxCell>
+                <mxCell id="chR-GYtbIn8in8LT53j0-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="再申請" vertex="1">
+                    <mxGeometry height="30" width="60" x="510" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="chR-GYtbIn8in8LT53j0-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="差し戻し" vertex="1">
+                    <mxGeometry height="30" width="60" x="470" y="315" as="geometry"/>
+                </mxCell>
+                <mxCell id="chR-GYtbIn8in8LT53j0-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="承認" vertex="1">
+                    <mxGeometry height="30" width="60" x="310" y="315" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

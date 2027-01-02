@@ -1,0 +1,237 @@
+<mxfile host="65bd71144e">
+    <diagram id="iaSh6HJSiXz9Ewd_w53x" name="ページ-1">
+        <mxGraphModel dx="1255" dy="1158" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="light-dark(#ffffff, #121212)" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-8" edge="1" parent="1" source="-CaCu88rICJM4yi6uqjX-1" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;endArrow=none;endFill=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="210" y="1280" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="承認者画面" vertex="1">
+                    <mxGeometry height="50" width="100" x="160" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-9" edge="1" parent="1" source="-CaCu88rICJM4yi6uqjX-2" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;endArrow=none;endFill=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="350" y="1280" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="API" vertex="1">
+                    <mxGeometry height="50" width="100" x="300" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-10" edge="1" parent="1" source="-CaCu88rICJM4yi6uqjX-3" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;dashed=1;endArrow=none;endFill=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="490" y="1290" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="DB" vertex="1">
+                    <mxGeometry height="50" width="100" x="440" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-11" edge="1" parent="1" source="-CaCu88rICJM4yi6uqjX-4" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;dashed=1;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="630" y="1310" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="申請者画面" vertex="1">
+                    <mxGeometry height="50" width="100" x="580" y="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-7" edge="1" parent="1" source="-CaCu88rICJM4yi6uqjX-5" style="edgeStyle=none;html=1;endArrow=none;endFill=0;dashed=1;">
+                    <mxGeometry relative="1" x="-0.217" as="geometry">
+                        <Array as="points"/>
+                        <mxPoint x="95" y="1290" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-5" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="承認者" vertex="1">
+                    <mxGeometry height="60" width="30" x="80" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-12" edge="1" parent="1" style="edgeStyle=none;html=1;dashed=1;endArrow=none;endFill=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="745" y="150" as="sourcePoint"/>
+                        <mxPoint x="750" y="1290" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-6" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;labelPerimeter=1;" value="申請者&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="30" x="730" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;opacity=40;opacityGroup=1;align=left;" value="承認者による差し戻し" vertex="1">
+                    <mxGeometry height="30" width="690" x="70" y="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-16" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="100" y="240" as="sourcePoint"/>
+                        <mxPoint x="210" y="240" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-17" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="210" y="270" as="sourcePoint"/>
+                        <mxPoint x="350" y="270" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="差し戻しボタン押下" vertex="1">
+                    <mxGeometry height="30" width="110" x="100" y="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="API-06 差し戻し要求" vertex="1">
+                    <mxGeometry height="30" width="120" x="220" y="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;opacity=50;opacityGroup=1;" value="認証確認&lt;div&gt;承認者ロール確認&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="40" width="120" x="290" y="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-21" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="350" y="370" as="sourcePoint"/>
+                        <mxPoint x="490" y="370" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="対象申請の取得" vertex="1">
+                    <mxGeometry height="30" width="120" x="360" y="340" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-23" edge="1" parent="1" style="endArrow=none;html=1;dashed=1;startArrow=open;startFill=0;endFill=0;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="350" y="410" as="sourcePoint"/>
+                        <mxPoint x="490" y="410" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-24" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="申請データ" vertex="1">
+                    <mxGeometry height="30" width="120" x="360" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-25" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;opacity=50;opacityGroup=1;" value="担当承認者・本人確認&lt;div&gt;申請状況確認&lt;/div&gt;&lt;div&gt;差し戻り理由の確認&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="60" width="130" x="290" y="430" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-26" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="350" y="540" as="sourcePoint"/>
+                        <mxPoint x="490" y="540" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="申請情報の確認" vertex="1">
+                    <mxGeometry height="30" width="120" x="360" y="510" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-29" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="350" y="740" as="sourcePoint"/>
+                        <mxPoint x="490" y="740" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-30" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="210" y="700" as="sourcePoint"/>
+                        <mxPoint x="350" y="700" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-31" edge="1" parent="1" style="endArrow=none;html=1;dashed=1;endFill=0;startArrow=open;startFill=0;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="210" y="650" as="sourcePoint"/>
+                        <mxPoint x="350" y="650" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-32" edge="1" parent="1" style="endArrow=none;html=1;dashed=1;endFill=0;startArrow=open;startFill=0;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="350" y="800" as="sourcePoint"/>
+                        <mxPoint x="490" y="800" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-33" edge="1" parent="1" style="endArrow=none;html=1;dashed=1;endFill=0;startArrow=open;startFill=0;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="210" y="840" as="sourcePoint"/>
+                        <mxPoint x="350" y="840" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-34" edge="1" parent="1" style="endArrow=none;html=1;dashed=1;endFill=0;startArrow=open;startFill=0;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="90" y="880" as="sourcePoint"/>
+                        <mxPoint x="210" y="880" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;opacity=40;opacityGroup=1;align=left;" value="時間経過後・申請者による申請状況の確認" vertex="1">
+                    <mxGeometry height="30" width="690" x="80" y="910" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-36" edge="1" parent="1" style="endArrow=none;html=1;endFill=0;startArrow=block;startFill=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="350" y="1000" as="sourcePoint"/>
+                        <mxPoint x="630" y="1000" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-37" edge="1" parent="1" style="endArrow=none;html=1;endFill=0;startArrow=block;startFill=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="630" y="980" as="sourcePoint"/>
+                        <mxPoint x="740" y="980" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-38" edge="1" parent="1" style="endArrow=open;html=1;endFill=0;startArrow=none;startFill=0;dashed=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="350" y="1150" as="sourcePoint"/>
+                        <mxPoint x="630" y="1150" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-39" edge="1" parent="1" style="endArrow=none;html=1;endFill=0;startArrow=open;startFill=0;dashed=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="351.25" y="1100" as="sourcePoint"/>
+                        <mxPoint x="488.75" y="1100" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-40" edge="1" parent="1" style="endArrow=none;html=1;endFill=0;startArrow=block;startFill=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="351.25" y="1050" as="sourcePoint"/>
+                        <mxPoint x="488.75" y="1050" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-41" edge="1" parent="1" style="endArrow=open;html=1;endFill=0;startArrow=none;startFill=0;dashed=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="630" y="1210" as="sourcePoint"/>
+                        <mxPoint x="747.5" y="1210" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-42" edge="1" parent="1" style="endArrow=none;html=1;dashed=1;endFill=0;startArrow=open;startFill=0;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="350" y="590" as="sourcePoint"/>
+                        <mxPoint x="490" y="590" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="更新確認" vertex="1">
+                    <mxGeometry height="30" width="120" x="360" y="560" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-44" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="差し戻し成功" vertex="1">
+                    <mxGeometry height="30" width="120" x="220" y="620" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="API-03&amp;nbsp; 一覧取得" vertex="1">
+                    <mxGeometry height="30" width="120" x="220" y="670" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="承認待ち一覧取得" vertex="1">
+                    <mxGeometry height="30" width="120" x="365" y="710" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="一覧データ" vertex="1">
+                    <mxGeometry height="30" width="120" x="360" y="770" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="取得結果" vertex="1">
+                    <mxGeometry height="30" width="120" x="220" y="810" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-49" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="一覧・完了結果表示" vertex="1">
+                    <mxGeometry height="30" width="120" x="90" y="850" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-50" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="画面を開く・再読込" vertex="1">
+                    <mxGeometry height="30" width="120" x="630" y="950" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="API-02 自分の申請一覧取得" vertex="1">
+                    <mxGeometry height="30" width="160" x="410" y="970" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-52" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="本人の申請一覧取得" vertex="1">
+                    <mxGeometry height="30" width="160" x="340" y="1020" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="申請データ" vertex="1">
+                    <mxGeometry height="30" width="160" x="340" y="1070" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="取得結果" vertex="1">
+                    <mxGeometry height="30" width="160" x="410" y="1120" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="状況・理由を表示" vertex="1">
+                    <mxGeometry height="30" width="160" x="610" y="1180" as="geometry"/>
+                </mxCell>
+                <mxCell id="-CaCu88rICJM4yi6uqjX-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;差し戻しを認識&lt;/b&gt;" vertex="1">
+                    <mxGeometry height="30" width="160" x="660" y="1230" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
